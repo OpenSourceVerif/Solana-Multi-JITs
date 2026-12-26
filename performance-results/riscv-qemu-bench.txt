@@ -1,0 +1,317 @@
+    Finished `bench` profile [optimized] target(s) in 0.03s
+     Running benches/vm_execution.rs (/tmp/rv64-parrot-timing.TcxhTs/run/target/riscv64gc-unknown-linux-gnu/release/deps/vm_execution-4873a30759df97da)
+Benchmarking init_start/parrot_jit
+Benchmarking init_start/parrot_jit: Warming up for 3.0000 s
+Benchmarking init_start/parrot_jit: Collecting 100 samples in estimated 5.0000 s (22M iterations)
+Benchmarking init_start/parrot_jit: Analyzing
+init_start/parrot_jit   time:   [221.06 ns 223.35 ns 226.22 ns]
+Found 3 outliers among 100 measurements (3.00%)
+  3 (3.00%) high mild
+
+Benchmarking address_translation/parrot_jit
+Benchmarking address_translation/parrot_jit: Warming up for 3.0000 s
+Benchmarking address_translation/parrot_jit: Collecting 100 samples in estimated 5.5072 s (900 iterations)
+Benchmarking address_translation/parrot_jit: Analyzing
+address_translation/parrot_jit
+                        time:   [6.1655 ms 6.2347 ms 6.3090 ms]
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+
+Benchmarking address_translation_stack_fixed/parrot_jit
+Benchmarking address_translation_stack_fixed/parrot_jit: Warming up for 3.0000 s
+Benchmarking address_translation_stack_fixed/parrot_jit: Collecting 100 samples in estimated 5.1400 s (1600 iterations)
+Benchmarking address_translation_stack_fixed/parrot_jit: Analyzing
+address_translation_stack_fixed/parrot_jit
+                        time:   [3.1818 ms 3.2148 ms 3.2493 ms]
+Found 5 outliers among 100 measurements (5.00%)
+  4 (4.00%) high mild
+  1 (1.00%) high severe
+
+Benchmarking address_translation_stack_dynamic/parrot_jit
+Benchmarking address_translation_stack_dynamic/parrot_jit: Warming up for 3.0000 s
+Benchmarking address_translation_stack_dynamic/parrot_jit: Collecting 100 samples in estimated 5.1997 s (1700 iterations)
+Benchmarking address_translation_stack_dynamic/parrot_jit: Analyzing
+address_translation_stack_dynamic/parrot_jit
+                        time:   [3.0219 ms 3.0502 ms 3.0826 ms]
+Found 5 outliers among 100 measurements (5.00%)
+  3 (3.00%) high mild
+  2 (2.00%) high severe
+
+Benchmarking empty_for_loop/parrot_jit
+Benchmarking empty_for_loop/parrot_jit: Warming up for 3.0000 s
+Benchmarking empty_for_loop/parrot_jit: Collecting 100 samples in estimated 5.6001 s (35k iterations)
+Benchmarking empty_for_loop/parrot_jit: Analyzing
+empty_for_loop/parrot_jit
+                        time:   [157.39 µs 158.51 µs 159.65 µs]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+
+Benchmarking call_depth_fixed/parrot_jit
+Benchmarking call_depth_fixed/parrot_jit: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 9.2s, enable flat sampling, or reduce sample count to 50.
+Benchmarking call_depth_fixed/parrot_jit: Collecting 100 samples in estimated 9.2385 s (5050 iterations)
+Benchmarking call_depth_fixed/parrot_jit: Analyzing
+call_depth_fixed/parrot_jit
+                        time:   [1.8236 ms 1.8357 ms 1.8486 ms]
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+
+Benchmarking call_depth_dynamic/parrot_jit
+Benchmarking call_depth_dynamic/parrot_jit: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 7.0s, enable flat sampling, or reduce sample count to 50.
+Benchmarking call_depth_dynamic/parrot_jit: Collecting 100 samples in estimated 6.9643 s (5050 iterations)
+Benchmarking call_depth_dynamic/parrot_jit: Analyzing
+call_depth_dynamic/parrot_jit
+                        time:   [1.3969 ms 1.4111 ms 1.4261 ms]
+Found 6 outliers among 100 measurements (6.00%)
+  5 (5.00%) high mild
+  1 (1.00%) high severe
+
+Benchmarking mem_ldxdw/parrot_jit
+Benchmarking mem_ldxdw/parrot_jit: Warming up for 3.0000 s
+Benchmarking mem_ldxdw/parrot_jit: Collecting 100 samples in estimated 5.2882 s (1500 iterations)
+Benchmarking mem_ldxdw/parrot_jit: Analyzing
+mem_ldxdw/parrot_jit    time:   [3.5772 ms 3.6184 ms 3.6623 ms]
+Found 8 outliers among 100 measurements (8.00%)
+  5 (5.00%) high mild
+  3 (3.00%) high severe
+
+Benchmarking compute/alu64_imm/v0/parrot_jit
+Benchmarking compute/alu64_imm/v0/parrot_jit: Warming up for 3.0000 s
+Benchmarking compute/alu64_imm/v0/parrot_jit: Collecting 100 samples in estimated 5.1916 s (20k iterations)
+Benchmarking compute/alu64_imm/v0/parrot_jit: Analyzing
+compute/alu64_imm/v0/parrot_jit
+                        time:   [255.02 µs 257.00 µs 258.92 µs]
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+
+Benchmarking compute/alu64_imm/v3/parrot_jit
+Benchmarking compute/alu64_imm/v3/parrot_jit: Warming up for 3.0000 s
+Benchmarking compute/alu64_imm/v3/parrot_jit: Collecting 100 samples in estimated 5.2102 s (20k iterations)
+Benchmarking compute/alu64_imm/v3/parrot_jit: Analyzing
+compute/alu64_imm/v3/parrot_jit
+                        time:   [255.94 µs 257.50 µs 259.07 µs]
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+
+Benchmarking compute/alu32_imm/v0/parrot_jit
+Benchmarking compute/alu32_imm/v0/parrot_jit: Warming up for 3.0000 s
+Benchmarking compute/alu32_imm/v0/parrot_jit: Collecting 100 samples in estimated 5.1832 s (20k iterations)
+Benchmarking compute/alu32_imm/v0/parrot_jit: Analyzing
+compute/alu32_imm/v0/parrot_jit
+                        time:   [254.70 µs 256.59 µs 258.70 µs]
+Found 5 outliers among 100 measurements (5.00%)
+  4 (4.00%) high mild
+  1 (1.00%) high severe
+
+Benchmarking compute/alu32_imm/v3/parrot_jit
+Benchmarking compute/alu32_imm/v3/parrot_jit: Warming up for 3.0000 s
+Benchmarking compute/alu32_imm/v3/parrot_jit: Collecting 100 samples in estimated 5.1445 s (20k iterations)
+Benchmarking compute/alu32_imm/v3/parrot_jit: Analyzing
+compute/alu32_imm/v3/parrot_jit
+                        time:   [261.80 µs 264.66 µs 267.78 µs]
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+
+Benchmarking compute/alu64_reg/v0/parrot_jit
+Benchmarking compute/alu64_reg/v0/parrot_jit: Warming up for 3.0000 s
+Benchmarking compute/alu64_reg/v0/parrot_jit: Collecting 100 samples in estimated 5.3309 s (66k iterations)
+Benchmarking compute/alu64_reg/v0/parrot_jit: Analyzing
+compute/alu64_reg/v0/parrot_jit
+                        time:   [80.554 µs 81.228 µs 82.056 µs]
+Found 7 outliers among 100 measurements (7.00%)
+  6 (6.00%) high mild
+  1 (1.00%) high severe
+
+Benchmarking compute/alu64_reg/v3/parrot_jit
+Benchmarking compute/alu64_reg/v3/parrot_jit: Warming up for 3.0000 s
+Benchmarking compute/alu64_reg/v3/parrot_jit: Collecting 100 samples in estimated 5.3725 s (66k iterations)
+Benchmarking compute/alu64_reg/v3/parrot_jit: Analyzing
+compute/alu64_reg/v3/parrot_jit
+                        time:   [80.467 µs 81.286 µs 82.343 µs]
+Found 6 outliers among 100 measurements (6.00%)
+  1 (1.00%) high mild
+  5 (5.00%) high severe
+
+Benchmarking compute/div_mod/v0/parrot_jit
+Benchmarking compute/div_mod/v0/parrot_jit: Warming up for 3.0000 s
+Benchmarking compute/div_mod/v0/parrot_jit: Collecting 100 samples in estimated 6.5215 s (15k iterations)
+Benchmarking compute/div_mod/v0/parrot_jit: Analyzing
+compute/div_mod/v0/parrot_jit
+                        time:   [428.98 µs 431.38 µs 433.86 µs]
+Found 5 outliers among 100 measurements (5.00%)
+  1 (1.00%) low mild
+  4 (4.00%) high mild
+
+Benchmarking compute/div_mod/v3/parrot_jit
+Benchmarking compute/div_mod/v3/parrot_jit: Warming up for 3.0000 s
+Benchmarking compute/div_mod/v3/parrot_jit: Collecting 100 samples in estimated 6.4955 s (15k iterations)
+Benchmarking compute/div_mod/v3/parrot_jit: Analyzing
+compute/div_mod/v3/parrot_jit
+                        time:   [423.35 µs 426.91 µs 431.12 µs]
+Found 3 outliers among 100 measurements (3.00%)
+  3 (3.00%) high mild
+
+Benchmarking compute/splitmix64/v0/parrot_jit
+Benchmarking compute/splitmix64/v0/parrot_jit: Warming up for 3.0000 s
+Benchmarking compute/splitmix64/v0/parrot_jit: Collecting 100 samples in estimated 5.3892 s (45k iterations)
+Benchmarking compute/splitmix64/v0/parrot_jit: Analyzing
+compute/splitmix64/v0/parrot_jit
+                        time:   [115.95 µs 116.71 µs 117.57 µs]
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+
+Benchmarking compute/splitmix64/v3/parrot_jit
+Benchmarking compute/splitmix64/v3/parrot_jit: Warming up for 3.0000 s
+Benchmarking compute/splitmix64/v3/parrot_jit: Collecting 100 samples in estimated 5.3023 s (45k iterations)
+Benchmarking compute/splitmix64/v3/parrot_jit: Analyzing
+compute/splitmix64/v3/parrot_jit
+                        time:   [117.49 µs 118.27 µs 119.08 µs]
+Found 6 outliers among 100 measurements (6.00%)
+  3 (3.00%) high mild
+  3 (3.00%) high severe
+
+Benchmarking compute/branches/v0/parrot_jit
+Benchmarking compute/branches/v0/parrot_jit: Warming up for 3.0000 s
+Benchmarking compute/branches/v0/parrot_jit: Collecting 100 samples in estimated 6.2897 s (20k iterations)
+Benchmarking compute/branches/v0/parrot_jit: Analyzing
+compute/branches/v0/parrot_jit
+                        time:   [309.33 µs 311.74 µs 314.23 µs]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high severe
+
+Benchmarking compute/branches/v3/parrot_jit
+Benchmarking compute/branches/v3/parrot_jit: Warming up for 3.0000 s
+Benchmarking compute/branches/v3/parrot_jit: Collecting 100 samples in estimated 6.3072 s (20k iterations)
+Benchmarking compute/branches/v3/parrot_jit: Analyzing
+compute/branches/v3/parrot_jit
+                        time:   [309.35 µs 311.52 µs 313.86 µs]
+Found 3 outliers among 100 measurements (3.00%)
+  3 (3.00%) high mild
+
+Benchmarking compute/stack_offsets/v0/parrot_jit
+Benchmarking compute/stack_offsets/v0/parrot_jit: Warming up for 3.0000 s
+Benchmarking compute/stack_offsets/v0/parrot_jit: Collecting 100 samples in estimated 6.8953 s (300 iterations)
+Benchmarking compute/stack_offsets/v0/parrot_jit: Analyzing
+compute/stack_offsets/v0/parrot_jit
+                        time:   [23.023 ms 23.231 ms 23.460 ms]
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+
+Benchmarking compute/stack_offsets/v3/parrot_jit
+Benchmarking compute/stack_offsets/v3/parrot_jit: Warming up for 3.0000 s
+Benchmarking compute/stack_offsets/v3/parrot_jit: Collecting 100 samples in estimated 6.8253 s (300 iterations)
+Benchmarking compute/stack_offsets/v3/parrot_jit: Analyzing
+compute/stack_offsets/v3/parrot_jit
+                        time:   [21.915 ms 22.075 ms 22.236 ms]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+
+Benchmarking compute/sum_input/v0/parrot_jit
+Benchmarking compute/sum_input/v0/parrot_jit: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 9.2s, enable flat sampling, or reduce sample count to 50.
+Benchmarking compute/sum_input/v0/parrot_jit: Collecting 100 samples in estimated 9.1832 s (5050 iterations)
+Benchmarking compute/sum_input/v0/parrot_jit: Analyzing
+compute/sum_input/v0/parrot_jit
+                        time:   [1.8052 ms 1.8175 ms 1.8299 ms]
+Found 5 outliers among 100 measurements (5.00%)
+  5 (5.00%) high mild
+
+Benchmarking compute/sum_input/v3/parrot_jit
+Benchmarking compute/sum_input/v3/parrot_jit: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 9.1s, enable flat sampling, or reduce sample count to 50.
+Benchmarking compute/sum_input/v3/parrot_jit: Collecting 100 samples in estimated 9.0621 s (5050 iterations)
+Benchmarking compute/sum_input/v3/parrot_jit: Analyzing
+compute/sum_input/v3/parrot_jit
+                        time:   [1.7706 ms 1.7798 ms 1.7895 ms]
+Found 5 outliers among 100 measurements (5.00%)
+  3 (3.00%) high mild
+  2 (2.00%) high severe
+
+Benchmarking syscalls/gather_bytes/v0/parrot_jit
+Benchmarking syscalls/gather_bytes/v0/parrot_jit: Warming up for 3.0000 s
+Benchmarking syscalls/gather_bytes/v0/parrot_jit: Collecting 100 samples in estimated 5.0116 s (61k iterations)
+Benchmarking syscalls/gather_bytes/v0/parrot_jit: Analyzing
+syscalls/gather_bytes/v0/parrot_jit
+                        time:   [81.928 µs 82.565 µs 83.204 µs]
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+
+Benchmarking syscalls/gather_bytes/v3/parrot_jit
+Benchmarking syscalls/gather_bytes/v3/parrot_jit: Warming up for 3.0000 s
+Benchmarking syscalls/gather_bytes/v3/parrot_jit: Collecting 100 samples in estimated 5.0612 s (66k iterations)
+Benchmarking syscalls/gather_bytes/v3/parrot_jit: Analyzing
+syscalls/gather_bytes/v3/parrot_jit
+                        time:   [76.689 µs 77.261 µs 77.829 µs]
+Found 9 outliers among 100 measurements (9.00%)
+  6 (6.00%) high mild
+  3 (3.00%) high severe
+
+Benchmarking syscalls/mem_frob/v0/parrot_jit
+Benchmarking syscalls/mem_frob/v0/parrot_jit: Warming up for 3.0000 s
+Benchmarking syscalls/mem_frob/v0/parrot_jit: Collecting 100 samples in estimated 5.1156 s (45k iterations)
+Benchmarking syscalls/mem_frob/v0/parrot_jit: Analyzing
+syscalls/mem_frob/v0/parrot_jit
+                        time:   [111.89 µs 112.77 µs 113.73 µs]
+Found 6 outliers among 100 measurements (6.00%)
+  6 (6.00%) high mild
+
+Benchmarking syscalls/mem_frob/v3/parrot_jit
+Benchmarking syscalls/mem_frob/v3/parrot_jit: Warming up for 3.0000 s
+Benchmarking syscalls/mem_frob/v3/parrot_jit: Collecting 100 samples in estimated 5.3997 s (50k iterations)
+Benchmarking syscalls/mem_frob/v3/parrot_jit: Analyzing
+syscalls/mem_frob/v3/parrot_jit
+                        time:   [105.77 µs 106.70 µs 107.65 µs]
+Found 5 outliers among 100 measurements (5.00%)
+  1 (1.00%) high mild
+  4 (4.00%) high severe
+
+Benchmarking syscalls/str_cmp/v0/parrot_jit
+Benchmarking syscalls/str_cmp/v0/parrot_jit: Warming up for 3.0000 s
+Benchmarking syscalls/str_cmp/v0/parrot_jit: Collecting 100 samples in estimated 5.5374 s (50k iterations)
+Benchmarking syscalls/str_cmp/v0/parrot_jit: Analyzing
+syscalls/str_cmp/v0/parrot_jit
+                        time:   [108.16 µs 109.06 µs 109.98 µs]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+
+Benchmarking syscalls/str_cmp/v3/parrot_jit
+Benchmarking syscalls/str_cmp/v3/parrot_jit: Warming up for 3.0000 s
+Benchmarking syscalls/str_cmp/v3/parrot_jit: Collecting 100 samples in estimated 5.3784 s (50k iterations)
+Benchmarking syscalls/str_cmp/v3/parrot_jit: Analyzing
+syscalls/str_cmp/v3/parrot_jit
+                        time:   [105.54 µs 106.45 µs 107.43 µs]
+Found 4 outliers among 100 measurements (4.00%)
+  2 (2.00%) high mild
+  2 (2.00%) high severe
+
+Benchmarking syscalls/mixed/v0/parrot_jit
+Benchmarking syscalls/mixed/v0/parrot_jit: Warming up for 3.0000 s
+Benchmarking syscalls/mixed/v0/parrot_jit: Collecting 100 samples in estimated 6.2476 s (20k iterations)
+Benchmarking syscalls/mixed/v0/parrot_jit: Analyzing
+syscalls/mixed/v0/parrot_jit
+                        time:   [304.81 µs 307.11 µs 309.39 µs]
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+
+Benchmarking syscalls/mixed/v3/parrot_jit
+Benchmarking syscalls/mixed/v3/parrot_jit: Warming up for 3.0000 s
+Benchmarking syscalls/mixed/v3/parrot_jit: Collecting 100 samples in estimated 5.8562 s (20k iterations)
+Benchmarking syscalls/mixed/v3/parrot_jit: Analyzing
+syscalls/mixed/v3/parrot_jit
+                        time:   [287.55 µs 289.95 µs 292.45 µs]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+
