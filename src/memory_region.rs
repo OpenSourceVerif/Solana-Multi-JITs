@@ -294,6 +294,7 @@ impl<'a> UnalignedMemoryMapping<'a> {
 
     /// Returns the `MemoryRegion` which may contain the given address.
     #[allow(clippy::arithmetic_side_effects)]
+    #[inline(always)]
     pub fn find_region(&self, vm_addr: u64) -> Option<(usize, &MemoryRegion)> {
         // Safety:
         // &mut references to the mapping cache are only created internally from methods that do not
@@ -521,7 +522,7 @@ impl<'a> MemoryMapping<'a> {
     ///
     /// This requires the [MemoryMapping] to be mutable and
     /// can cause previously translated addresses to become invalid.
-    #[inline]
+    #[inline(always)]
     pub fn map_with_access_violation_handler(
         &mut self,
         access_type: AccessType,
@@ -568,7 +569,7 @@ impl<'a> MemoryMapping<'a> {
             ProgramResult::Ok(host_addr) => {
                 ProgramResult::Ok(unsafe { ptr::read_unaligned::<T>(host_addr as *const T) }.into())
             }
-            err => err,
+            ProgramResult::Err(e) => ProgramResult::Err(e),
         }
     }
 
@@ -587,6 +588,7 @@ impl<'a> MemoryMapping<'a> {
     }
 
     /// Returns the `MemoryRegion` which may contain the given address.
+    #[inline(always)]
     pub fn find_region(&self, vm_addr: u64) -> Option<(usize, &MemoryRegion)> {
         match self {
             MemoryMapping::Identity => None,

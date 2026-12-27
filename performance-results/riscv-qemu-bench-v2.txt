@@ -1,0 +1,378 @@
+JIT config init_start: noop_instruction_rate=0
+JIT check init_start: V0, 3 instructions, result 42, 3800 code bytes
+Benchmarking init_start/jit
+Benchmarking init_start/jit: Warming up for 3.0000 s
+Benchmarking init_start/jit: Collecting 100 samples in estimated 5.0007 s (35M iterations)
+Benchmarking init_start/jit: Analyzing
+init_start/jit          time:   [144.70 ns 145.59 ns 146.57 ns]
+Found 9 outliers among 100 measurements (9.00%)
+  1 (1.00%) low mild
+  5 (5.00%) high mild
+  3 (3.00%) high severe
+
+JIT config address_translation: noop_instruction_rate=0
+JIT check address_translation: V4, 655362 instructions, result 131072, 3784 code bytes
+Benchmarking address_translation/jit
+Benchmarking address_translation/jit: Warming up for 3.0000 s
+Benchmarking address_translation/jit: Collecting 100 samples in estimated 5.3362 s (1500 iterations)
+Benchmarking address_translation/jit: Analyzing
+address_translation/jit time:   [3.5534 ms 3.5771 ms 3.6014 ms]
+Found 4 outliers among 100 measurements (4.00%)
+  4 (4.00%) high mild
+
+JIT config address_translation_stack_fixed: noop_instruction_rate=0
+JIT check address_translation_stack_fixed: V0, 524290 instructions, result 0, 3808 code bytes
+Benchmarking address_translation_stack_fixed/jit
+Benchmarking address_translation_stack_fixed/jit: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 9.6s, enable flat sampling, or reduce sample count to 50.
+Benchmarking address_translation_stack_fixed/jit: Collecting 100 samples in estimated 9.5833 s (5050 iterations)
+Benchmarking address_translation_stack_fixed/jit: Analyzing
+address_translation_stack_fixed/jit
+                        time:   [1.8675 ms 1.8758 ms 1.8844 ms]
+Found 5 outliers among 100 measurements (5.00%)
+  1 (1.00%) low mild
+  2 (2.00%) high mild
+  2 (2.00%) high severe
+
+JIT config address_translation_stack_dynamic: noop_instruction_rate=0
+JIT check address_translation_stack_dynamic: V4, 524290 instructions, result 0, 3828 code bytes
+Benchmarking address_translation_stack_dynamic/jit
+Benchmarking address_translation_stack_dynamic/jit: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 9.2s, enable flat sampling, or reduce sample count to 50.
+Benchmarking address_translation_stack_dynamic/jit: Collecting 100 samples in estimated 9.1750 s (5050 iterations)
+Benchmarking address_translation_stack_dynamic/jit: Analyzing
+address_translation_stack_dynamic/jit
+                        time:   [1.8169 ms 1.8279 ms 1.8394 ms]
+Found 5 outliers among 100 measurements (5.00%)
+  5 (5.00%) high mild
+
+JIT config empty_for_loop: noop_instruction_rate=0
+JIT check empty_for_loop: V4, 262146 instructions, result 0, 3752 code bytes
+Benchmarking empty_for_loop/jit
+Benchmarking empty_for_loop/jit: Warming up for 3.0000 s
+Benchmarking empty_for_loop/jit: Collecting 100 samples in estimated 5.3876 s (40k iterations)
+Benchmarking empty_for_loop/jit: Analyzing
+empty_for_loop/jit      time:   [130.98 µs 132.16 µs 133.54 µs]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+
+JIT config call_depth_fixed: noop_instruction_rate=0
+JIT check call_depth_fixed: V0, 137218 instructions, result 0, 4208 code bytes
+Benchmarking call_depth_fixed/jit
+Benchmarking call_depth_fixed/jit: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 6.0s, enable flat sampling, or reduce sample count to 60.
+Benchmarking call_depth_fixed/jit: Collecting 100 samples in estimated 6.0095 s (5050 iterations)
+Benchmarking call_depth_fixed/jit: Analyzing
+call_depth_fixed/jit    time:   [1.2118 ms 1.2300 ms 1.2529 ms]
+Found 5 outliers among 100 measurements (5.00%)
+  3 (3.00%) high mild
+  2 (2.00%) high severe
+
+JIT config call_depth_dynamic: noop_instruction_rate=0
+JIT check call_depth_dynamic: V4, 156675 instructions, result 0, 4124 code bytes
+Benchmarking call_depth_dynamic/jit
+Benchmarking call_depth_dynamic/jit: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 5.5s, enable flat sampling, or reduce sample count to 60.
+Benchmarking call_depth_dynamic/jit: Collecting 100 samples in estimated 5.4618 s (5050 iterations)
+Benchmarking call_depth_dynamic/jit: Analyzing
+call_depth_dynamic/jit  time:   [1.0628 ms 1.0701 ms 1.0779 ms]
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+
+JIT config mem_ldxdw: noop_instruction_rate=0
+JIT check mem_ldxdw: V0, 196610 instructions, result 0, 3780 code bytes
+Benchmarking mem_ldxdw/jit
+Benchmarking mem_ldxdw/jit: Warming up for 3.0000 s
+Benchmarking mem_ldxdw/jit: Collecting 100 samples in estimated 5.0036 s (2300 iterations)
+Benchmarking mem_ldxdw/jit: Analyzing
+mem_ldxdw/jit           time:   [2.1397 ms 2.1615 ms 2.1856 ms]
+Found 7 outliers among 100 measurements (7.00%)
+  3 (3.00%) high mild
+  4 (4.00%) high severe
+
+JIT config compute/alu64_imm/v0: noop_instruction_rate=0
+JIT check compute/alu64_imm/v0: V0, 557063 instructions, result 11101564492493529456, 3976 code bytes
+Benchmarking compute/alu64_imm/v0/jit
+Benchmarking compute/alu64_imm/v0/jit: Warming up for 3.0000 s
+Benchmarking compute/alu64_imm/v0/jit: Collecting 100 samples in estimated 5.3627 s (61k iterations)
+Benchmarking compute/alu64_imm/v0/jit: Analyzing
+compute/alu64_imm/v0/jit
+                        time:   [87.351 µs 87.955 µs 88.667 µs]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high severe
+
+JIT config compute/alu64_imm/v3: noop_instruction_rate=0
+JIT check compute/alu64_imm/v3: V3, 557063 instructions, result 11101564492493529456, 3936 code bytes
+Benchmarking compute/alu64_imm/v3/jit
+Benchmarking compute/alu64_imm/v3/jit: Warming up for 3.0000 s
+Benchmarking compute/alu64_imm/v3/jit: Collecting 100 samples in estimated 5.2915 s (61k iterations)
+Benchmarking compute/alu64_imm/v3/jit: Analyzing
+compute/alu64_imm/v3/jit
+                        time:   [87.259 µs 87.685 µs 88.113 µs]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+
+JIT config compute/alu32_imm/v0: noop_instruction_rate=0
+JIT check compute/alu32_imm/v0: V0, 557063 instructions, result 6985612535, 4076 code bytes
+Benchmarking compute/alu32_imm/v0/jit
+Benchmarking compute/alu32_imm/v0/jit: Warming up for 3.0000 s
+Benchmarking compute/alu32_imm/v0/jit: Collecting 100 samples in estimated 5.3440 s (61k iterations)
+Benchmarking compute/alu32_imm/v0/jit: Analyzing
+compute/alu32_imm/v0/jit
+                        time:   [87.748 µs 88.362 µs 88.979 µs]
+Found 5 outliers among 100 measurements (5.00%)
+  2 (2.00%) high mild
+  3 (3.00%) high severe
+
+JIT config compute/alu32_imm/v3: noop_instruction_rate=0
+JIT check compute/alu32_imm/v3: V3, 557063 instructions, result 6985612535, 4036 code bytes
+Benchmarking compute/alu32_imm/v3/jit
+Benchmarking compute/alu32_imm/v3/jit: Warming up for 3.0000 s
+Benchmarking compute/alu32_imm/v3/jit: Collecting 100 samples in estimated 5.2589 s (61k iterations)
+Benchmarking compute/alu32_imm/v3/jit: Analyzing
+compute/alu32_imm/v3/jit
+                        time:   [86.355 µs 86.900 µs 87.459 µs]
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+
+JIT config compute/alu64_reg/v0: noop_instruction_rate=0
+JIT check compute/alu64_reg/v0: V0, 557066 instructions, result 4017505693, 3880 code bytes
+Benchmarking compute/alu64_reg/v0/jit
+Benchmarking compute/alu64_reg/v0/jit: Warming up for 3.0000 s
+Benchmarking compute/alu64_reg/v0/jit: Collecting 100 samples in estimated 5.2173 s (66k iterations)
+Benchmarking compute/alu64_reg/v0/jit: Analyzing
+compute/alu64_reg/v0/jit
+                        time:   [78.836 µs 79.272 µs 79.741 µs]
+Found 8 outliers among 100 measurements (8.00%)
+  1 (1.00%) low mild
+  5 (5.00%) high mild
+  2 (2.00%) high severe
+
+JIT config compute/alu64_reg/v3: noop_instruction_rate=0
+JIT check compute/alu64_reg/v3: V3, 557066 instructions, result 4017505693, 3880 code bytes
+Benchmarking compute/alu64_reg/v3/jit
+Benchmarking compute/alu64_reg/v3/jit: Warming up for 3.0000 s
+Benchmarking compute/alu64_reg/v3/jit: Collecting 100 samples in estimated 5.1916 s (66k iterations)
+Benchmarking compute/alu64_reg/v3/jit: Analyzing
+compute/alu64_reg/v3/jit
+                        time:   [79.129 µs 79.690 µs 80.235 µs]
+Found 3 outliers among 100 measurements (3.00%)
+  3 (3.00%) high mild
+
+JIT config compute/div_mod/v0: noop_instruction_rate=0
+JIT check compute/div_mod/v0: V0, 622594 instructions, result 20976955446824, 3924 code bytes
+Benchmarking compute/div_mod/v0/jit
+Benchmarking compute/div_mod/v0/jit: Warming up for 3.0000 s
+Benchmarking compute/div_mod/v0/jit: Collecting 100 samples in estimated 6.8726 s (15k iterations)
+Benchmarking compute/div_mod/v0/jit: Analyzing
+compute/div_mod/v0/jit  time:   [450.92 µs 453.20 µs 455.75 µs]
+Found 4 outliers among 100 measurements (4.00%)
+  4 (4.00%) high mild
+
+JIT config compute/div_mod/v3: noop_instruction_rate=0
+JIT check compute/div_mod/v3: V3, 622594 instructions, result 20976955446824, 3924 code bytes
+Benchmarking compute/div_mod/v3/jit
+Benchmarking compute/div_mod/v3/jit: Warming up for 3.0000 s
+Benchmarking compute/div_mod/v3/jit: Collecting 100 samples in estimated 7.0286 s (15k iterations)
+Benchmarking compute/div_mod/v3/jit: Analyzing
+compute/div_mod/v3/jit  time:   [457.64 µs 462.33 µs 467.24 µs]
+Found 9 outliers among 100 measurements (9.00%)
+  6 (6.00%) high mild
+  3 (3.00%) high severe
+
+JIT config compute/splitmix64/v0: noop_instruction_rate=0
+JIT check compute/splitmix64/v0: V0, 524293 instructions, result 5869475330271996044, 4092 code bytes
+Benchmarking compute/splitmix64/v0/jit
+Benchmarking compute/splitmix64/v0/jit: Warming up for 3.0000 s
+Benchmarking compute/splitmix64/v0/jit: Collecting 100 samples in estimated 5.0351 s (71k iterations)
+Benchmarking compute/splitmix64/v0/jit: Analyzing
+compute/splitmix64/v0/jit
+                        time:   [70.077 µs 70.577 µs 71.062 µs]
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+
+JIT config compute/splitmix64/v3: noop_instruction_rate=0
+JIT check compute/splitmix64/v3: V3, 524293 instructions, result 5869475330271996044, 4092 code bytes
+Benchmarking compute/splitmix64/v3/jit
+Benchmarking compute/splitmix64/v3/jit: Warming up for 3.0000 s
+Benchmarking compute/splitmix64/v3/jit: Collecting 100 samples in estimated 5.3570 s (76k iterations)
+Benchmarking compute/splitmix64/v3/jit: Analyzing
+compute/splitmix64/v3/jit
+                        time:   [69.804 µs 70.294 µs 70.811 µs]
+Found 5 outliers among 100 measurements (5.00%)
+  2 (2.00%) high mild
+  3 (3.00%) high severe
+
+JIT config compute/branches/v0: noop_instruction_rate=0
+JIT check compute/branches/v0: V0, 557111 instructions, result 3780346429023446602, 4100 code bytes
+Benchmarking compute/branches/v0/jit
+Benchmarking compute/branches/v0/jit: Warming up for 3.0000 s
+Benchmarking compute/branches/v0/jit: Collecting 100 samples in estimated 5.3890 s (20k iterations)
+Benchmarking compute/branches/v0/jit: Analyzing
+compute/branches/v0/jit time:   [260.70 µs 262.94 µs 265.30 µs]
+Found 5 outliers among 100 measurements (5.00%)
+  4 (4.00%) high mild
+  1 (1.00%) high severe
+
+JIT config compute/branches/v3: noop_instruction_rate=0
+JIT check compute/branches/v3: V3, 557111 instructions, result 3780346429023446602, 4100 code bytes
+Benchmarking compute/branches/v3/jit
+Benchmarking compute/branches/v3/jit: Warming up for 3.0000 s
+Benchmarking compute/branches/v3/jit: Collecting 100 samples in estimated 5.4300 s (20k iterations)
+Benchmarking compute/branches/v3/jit: Analyzing
+compute/branches/v3/jit time:   [266.57 µs 268.20 µs 269.86 µs]
+Found 6 outliers among 100 measurements (6.00%)
+  2 (2.00%) low mild
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+
+JIT config compute/stack_offsets/v0: noop_instruction_rate=0
+JIT check compute/stack_offsets/v0: V0, 753666 instructions, result 140739255861248, 4396 code bytes
+Benchmarking compute/stack_offsets/v0/jit
+Benchmarking compute/stack_offsets/v0/jit: Warming up for 3.0000 s
+Benchmarking compute/stack_offsets/v0/jit: Collecting 100 samples in estimated 5.1258 s (300 iterations)
+Benchmarking compute/stack_offsets/v0/jit: Analyzing
+compute/stack_offsets/v0/jit
+                        time:   [17.082 ms 17.218 ms 17.362 ms]
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+
+JIT config compute/stack_offsets/v3: noop_instruction_rate=0
+JIT check compute/stack_offsets/v3: V3, 753666 instructions, result 140739255861248, 4396 code bytes
+Benchmarking compute/stack_offsets/v3/jit
+Benchmarking compute/stack_offsets/v3/jit: Warming up for 3.0000 s
+Benchmarking compute/stack_offsets/v3/jit: Collecting 100 samples in estimated 6.6367 s (400 iterations)
+Benchmarking compute/stack_offsets/v3/jit: Analyzing
+compute/stack_offsets/v3/jit
+                        time:   [16.790 ms 16.943 ms 17.101 ms]
+Found 7 outliers among 100 measurements (7.00%)
+  7 (7.00%) high mild
+
+JIT config compute/sum_input/v0: noop_instruction_rate=0
+JIT check compute/sum_input/v0: V0, 74051 instructions, result 4665799304579776512, 4196 code bytes
+Benchmarking compute/sum_input/v0/jit
+Benchmarking compute/sum_input/v0/jit: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 5.2s, enable flat sampling, or reduce sample count to 60.
+Benchmarking compute/sum_input/v0/jit: Collecting 100 samples in estimated 5.1773 s (5050 iterations)
+Benchmarking compute/sum_input/v0/jit: Analyzing
+compute/sum_input/v0/jit
+                        time:   [1.0173 ms 1.0248 ms 1.0331 ms]
+Found 9 outliers among 100 measurements (9.00%)
+  6 (6.00%) high mild
+  3 (3.00%) high severe
+
+JIT config compute/sum_input/v3: noop_instruction_rate=0
+JIT check compute/sum_input/v3: V3, 74051 instructions, result 4665799304579776512, 4196 code bytes
+Benchmarking compute/sum_input/v3/jit
+Benchmarking compute/sum_input/v3/jit: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 5.2s, enable flat sampling, or reduce sample count to 60.
+Benchmarking compute/sum_input/v3/jit: Collecting 100 samples in estimated 5.2189 s (5050 iterations)
+Benchmarking compute/sum_input/v3/jit: Analyzing
+compute/sum_input/v3/jit
+                        time:   [1.0150 ms 1.0239 ms 1.0335 ms]
+Found 8 outliers among 100 measurements (8.00%)
+  5 (5.00%) high mild
+  3 (3.00%) high severe
+
+JIT config syscalls/gather_bytes/v0: noop_instruction_rate=0
+JIT check syscalls/gather_bytes/v0: V0, 8003 instructions, result 4328719365, 3852 code bytes
+Benchmarking syscalls/gather_bytes/v0/jit
+Benchmarking syscalls/gather_bytes/v0/jit: Warming up for 3.0000 s
+Benchmarking syscalls/gather_bytes/v0/jit: Collecting 100 samples in estimated 5.0494 s (146k iterations)
+Benchmarking syscalls/gather_bytes/v0/jit: Analyzing
+syscalls/gather_bytes/v0/jit
+                        time:   [34.249 µs 34.507 µs 34.796 µs]
+Found 6 outliers among 100 measurements (6.00%)
+  5 (5.00%) high mild
+  1 (1.00%) high severe
+
+JIT config syscalls/gather_bytes/v3: noop_instruction_rate=0
+JIT check syscalls/gather_bytes/v3: V3, 8003 instructions, result 4328719365, 3852 code bytes
+Benchmarking syscalls/gather_bytes/v3/jit
+Benchmarking syscalls/gather_bytes/v3/jit: Warming up for 3.0000 s
+Benchmarking syscalls/gather_bytes/v3/jit: Collecting 100 samples in estimated 5.1197 s (146k iterations)
+Benchmarking syscalls/gather_bytes/v3/jit: Analyzing
+syscalls/gather_bytes/v3/jit
+                        time:   [34.586 µs 34.815 µs 35.058 µs]
+Found 6 outliers among 100 measurements (6.00%)
+  4 (4.00%) high mild
+  2 (2.00%) high severe
+
+JIT config syscalls/mem_frob/v0: noop_instruction_rate=0
+JIT check syscalls/mem_frob/v0: V0, 5003 instructions, result 0, 3840 code bytes
+Benchmarking syscalls/mem_frob/v0/jit
+Benchmarking syscalls/mem_frob/v0/jit: Warming up for 3.0000 s
+Benchmarking syscalls/mem_frob/v0/jit: Collecting 100 samples in estimated 5.3212 s (81k iterations)
+Benchmarking syscalls/mem_frob/v0/jit: Analyzing
+syscalls/mem_frob/v0/jit
+                        time:   [65.590 µs 66.141 µs 66.724 µs]
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+
+JIT config syscalls/mem_frob/v3: noop_instruction_rate=0
+JIT check syscalls/mem_frob/v3: V3, 5003 instructions, result 0, 3840 code bytes
+Benchmarking syscalls/mem_frob/v3/jit
+Benchmarking syscalls/mem_frob/v3/jit: Warming up for 3.0000 s
+Benchmarking syscalls/mem_frob/v3/jit: Collecting 100 samples in estimated 5.2636 s (81k iterations)
+Benchmarking syscalls/mem_frob/v3/jit: Analyzing
+syscalls/mem_frob/v3/jit
+                        time:   [65.239 µs 65.818 µs 66.469 µs]
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+
+JIT config syscalls/str_cmp/v0: noop_instruction_rate=0
+JIT check syscalls/str_cmp/v0: V0, 7003 instructions, result 1, 3856 code bytes
+Benchmarking syscalls/str_cmp/v0/jit
+Benchmarking syscalls/str_cmp/v0/jit: Warming up for 3.0000 s
+Benchmarking syscalls/str_cmp/v0/jit: Collecting 100 samples in estimated 5.1617 s (66k iterations)
+Benchmarking syscalls/str_cmp/v0/jit: Analyzing
+syscalls/str_cmp/v0/jit time:   [78.904 µs 79.457 µs 80.091 µs]
+Found 8 outliers among 100 measurements (8.00%)
+  6 (6.00%) high mild
+  2 (2.00%) high severe
+
+JIT config syscalls/str_cmp/v3: noop_instruction_rate=0
+JIT check syscalls/str_cmp/v3: V3, 7003 instructions, result 1, 3856 code bytes
+Benchmarking syscalls/str_cmp/v3/jit
+Benchmarking syscalls/str_cmp/v3/jit: Warming up for 3.0000 s
+Benchmarking syscalls/str_cmp/v3/jit: Collecting 100 samples in estimated 5.2235 s (66k iterations)
+Benchmarking syscalls/str_cmp/v3/jit: Analyzing
+syscalls/str_cmp/v3/jit time:   [79.381 µs 79.939 µs 80.510 µs]
+Found 4 outliers among 100 measurements (4.00%)
+  1 (1.00%) high mild
+  3 (3.00%) high severe
+
+JIT config syscalls/mixed/v0: noop_instruction_rate=0
+JIT check syscalls/mixed/v0: V0, 16003 instructions, result 1, 4068 code bytes
+Benchmarking syscalls/mixed/v0/jit
+Benchmarking syscalls/mixed/v0/jit: Warming up for 3.0000 s
+Benchmarking syscalls/mixed/v0/jit: Collecting 100 samples in estimated 5.4326 s (30k iterations)
+Benchmarking syscalls/mixed/v0/jit: Analyzing
+syscalls/mixed/v0/jit   time:   [179.79 µs 181.23 µs 182.74 µs]
+Found 7 outliers among 100 measurements (7.00%)
+  1 (1.00%) low mild
+  4 (4.00%) high mild
+  2 (2.00%) high severe
+
+JIT config syscalls/mixed/v3: noop_instruction_rate=0
+JIT check syscalls/mixed/v3: V3, 16003 instructions, result 1, 4068 code bytes
+Benchmarking syscalls/mixed/v3/jit
+Benchmarking syscalls/mixed/v3/jit: Warming up for 3.0000 s
+Benchmarking syscalls/mixed/v3/jit: Collecting 100 samples in estimated 5.4875 s (30k iterations)
+Benchmarking syscalls/mixed/v3/jit: Analyzing
+syscalls/mixed/v3/jit   time:   [180.86 µs 182.14 µs 183.48 µs]
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+

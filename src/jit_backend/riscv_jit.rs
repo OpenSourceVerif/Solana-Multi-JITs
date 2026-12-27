@@ -79,8 +79,11 @@ pub(crate) unsafe fn invoke_trampoline<C: ContextObject>(
         inlateout("a6") instruction_meter => _,
         inlateout("s7") entrypoint => _,
         inlateout("a7") registers => _,
-        lateout("a1") _, lateout("a2") _, lateout("a3") _, lateout("a4") _,
-        lateout("a5") _, lateout("s2") _, lateout("s3") _, lateout("s4") _, lateout("s5") _,
+        // The JIT uses s2..s5 for guest registers and s6 for the return
+        // address. The trampoline restores s0 and s1 itself.
+        lateout("s2") _, lateout("s3") _, lateout("s4") _, lateout("s5") _, lateout("s6") _,
+        // Generated code and the helpers it calls may overwrite caller-saved registers.
+        clobber_abi("C"),
     );
 }
 
